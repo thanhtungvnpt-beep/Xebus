@@ -1,0 +1,6 @@
+{
+  "name": "Vendor Trip Booking Pro",
+  "description": "Hệ thống điều phối và quản lý chuyến xe đưa đón nhân viên Vendor theo lộ trình Daily Roadmap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
